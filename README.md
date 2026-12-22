@@ -10,7 +10,12 @@
 > 说明：代码是在 AI 编码工具辅助下搭建的，需求、数据口径、校验规则、评测集和验收由本人完成；
 > 数据来自本人参加统计建模大赛时采集与整理的公开数据，已做脱敏。
 本地演示：http://localhost:8512
-> 
+>
+> <img width="2530" height="1410" alt="image" src="https://github.com/user-attachments/assets/b94af244-15a8-47b1-8665-3f94e6b7a4ae" />
+> ![Uploading image.png…]()
+
+<img width="2419" height="1406" alt="image" src="https://github.com/user-attachments/assets/5dbea5c6-02d0-48cf-bfd9-3ff8bc1b9466" />
+
 ## 架构
 
 ```
